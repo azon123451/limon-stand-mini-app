@@ -1,0 +1,46 @@
+{
+  "categories": [
+    {
+      "id": "drinks",
+      "title": "Напитки",
+      "products": [
+        {
+          "id": "cola-330",
+          "title": "Coca-Cola 0.33л",
+          "price": 120,
+          "image": "https://images.unsplash.com/photo-1613478223719-2c9b7a5b8294?q=80&w=800&auto=format&fit=crop",
+          "flavors": []
+        },
+        {
+          "id": "fanta-330",
+          "title": "Fanta 0.33л",
+          "price": 110,
+          "image": "https://images.unsplash.com/photo-1622487831195-77a5df2d9e56?q=80&w=800&auto=format&fit=crop",
+          "flavors": []
+        }
+      ]
+    },
+    {
+      "id": "icecream",
+      "title": "Мороженое",
+      "products": [
+        {
+          "id": "ice-cream-cup",
+          "title": "Мороженое в стаканчике",
+          "price": 150,
+          "image": "https://images.unsplash.com/photo-1488900128323-21503983a07e?q=80&w=800&auto=format&fit=crop",
+          "flavors": ["Ваниль", "Шоколад", "Клубника"]
+        },
+        {
+          "id": "ice-cream-bar",
+          "title": "Эскимо",
+          "price": 140,
+          "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?q=80&w=800&auto=format&fit=crop",
+          "flavors": ["Шоколад", "Карамель"]
+        }
+      ]
+    }
+  ]
+}
+
+
